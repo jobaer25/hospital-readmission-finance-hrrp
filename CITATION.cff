@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "Hospital Financial Characteristics, Care Capacity and Excess Readmissions under the Hospital Readmissions Reduction Program: data and code"
+authors:
+  - family-names: "Ahmed"
+    given-names: "Jobaer"
+    affiliation: "Daffodil International University"
+version: "1.0"
+date-released: 2026-12-12
+license: MIT
